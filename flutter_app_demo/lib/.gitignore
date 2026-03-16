@@ -1,0 +1,28 @@
+# Flutter / Dart
+flutter_app_demo/.dart_tool/
+flutter_app_demo/.packages
+flutter_app_demo/build/
+flutter_app_demo/.flutter-plugins
+flutter_app_demo/.flutter-plugins-dependencies
+flutter_app_demo/.metadata
+flutter_app_demo/android/.gradle/
+flutter_app_demo/android/app/debug
+flutter_app_demo/android/app/profile
+flutter_app_demo/android/app/release
+
+# Flutter IDE files
+flutter_app_demo/.idea/
+flutter_app_demo/*.iml
+
+# Python
+backend_python/__pycache__/
+backend_python/*.pyc
+backend_python/.venv/
+backend_python/venv/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
